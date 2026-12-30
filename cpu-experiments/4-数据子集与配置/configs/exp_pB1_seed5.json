@@ -1,0 +1,20 @@
+{
+  "n_shots": 1,
+  "save_prompt": true,
+  "prompt": "p0_baseline",
+  "subset": "data/subset/subset_v1_head60.jsonl",
+  "model_path": "models/Qwen2.5-1.5B-Instruct",
+  "mode": "single",
+  "gen": {
+    "device": "cpu",
+    "do_sample": false,
+    "dtype": "float32",
+    "batch_size": 8,
+    "seed": 5,
+    "max_new_tokens": 16
+  },
+  "owner": "组员B(少样本)/波动实验",
+  "change": "1-shot 多 seed 波动实验（seed=5，子集前 60 题）",
+  "exp_id": "P_B1_seed5",
+  "demo_mode": "answer_only"
+}

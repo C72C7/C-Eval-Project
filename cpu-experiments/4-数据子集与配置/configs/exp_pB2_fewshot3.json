@@ -1,0 +1,20 @@
+{
+    "n_shots":  3,
+    "save_prompt":  true,
+    "prompt":  "p0_baseline",
+    "subset":  "data/subset/subset_v1.jsonl",
+    "model_path":  "models/Qwen2.5-1.5B-Instruct",
+    "mode":  "single",
+    "gen":  {
+                "device":  "cpu",
+                "do_sample":  false,
+                "dtype":  "float32",
+                "batch_size":  8,
+                "seed":  0,
+                "max_new_tokens":  16
+            },
+    "owner":  "组员B(少样本)",
+    "change":  "zero-shot -\u003e 3-shot（示例取自 dev 集，answer_only 格式）",
+    "exp_id":  "P_B2_fewshot3",
+    "demo_mode":  "answer_only"
+}

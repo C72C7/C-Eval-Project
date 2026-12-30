@@ -1,0 +1,23 @@
+{
+  "n_shots": 1,
+  "save_prompt": true,
+  "prompt": "p0_baseline",
+  "subset": "data/subset/subset_v1.jsonl",
+  "model_path": "models/Qwen2.5-1.5B-Instruct",
+  "mode": "selfconsistency",
+  "gen": {
+    "max_new_tokens": 16,
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "batch_size": 8,
+    "seed": 0,
+    "device": "cpu",
+    "dtype": "float32"
+  },
+  "owner": "小组最终方案",
+  "change": "1-shot 提示 + 3 次采样(T=0.7)多数投票；小组综合最优",
+  "exp_id": "FINAL_B1_sc3",
+  "demo_mode": "answer_only",
+  "n_samples": 3
+}

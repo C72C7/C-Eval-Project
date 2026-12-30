@@ -1,0 +1,4 @@
+torch==2.0.0+cu118
+transformers==4.45.2
+pandas
+notebook

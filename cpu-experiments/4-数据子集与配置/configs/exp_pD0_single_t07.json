@@ -1,0 +1,21 @@
+{
+    "n_shots":  0,
+    "save_prompt":  true,
+    "prompt":  "p0_baseline",
+    "subset":  "data/subset/subset_v1.jsonl",
+    "model_path":  "models/Qwen2.5-1.5B-Instruct",
+    "mode":  "single",
+    "gen":  {
+                "top_p":  0.9,
+                "device":  "cpu",
+                "do_sample":  true,
+                "dtype":  "float32",
+                "temperature":  0.7,
+                "max_new_tokens":  16,
+                "seed":  0,
+                "batch_size":  8
+            },
+    "change":  "**对照**：同预算下的单次采样(temperature=0.7)，不做投票（其余同 P0）",
+    "owner":  "组员D(投票)",
+    "exp_id":  "P_D0_single_t07"
+}

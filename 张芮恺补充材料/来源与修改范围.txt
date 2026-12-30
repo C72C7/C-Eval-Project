@@ -1,0 +1,8 @@
+原始来源：本次用户提供的C-Eval-精简提交版.zip。
+数据：ceval/ceval-exam，revision=617524a00b307ff6f9933702f724131fe12ca7ce；正式卷CSV、答案和示例未修改。
+模型：Qwen/Qwen2.5-1.5B-Instruct，使用原README指定revision及模型文件SHA256。
+评分器：逐字沿用原run_eval.py中extract的规则，不重新定义宽松答案格式。
+提示：baseline沿用run_eval.make_prompt；一道例题沿用Qwen15B_3_1shot.ipynb的拼接形式。
+新增：zrk_eval.py、configs、补充说明、复现登记模板、核验输出；角色提示、加强格式和1/2/5次投票是新补实现，不是找回的历史CPU代码。
+AI用途：辅助检查压缩包、编写新补运行/评分工具、整理待办与核验材料。需成员本人审阅代码并完成实际实验。
+保留：原始Notebook、CSV、适配器、PPT及CPU历史提交表；没有修改既有实验成绩。

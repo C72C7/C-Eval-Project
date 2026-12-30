@@ -1,0 +1,67 @@
+运行位置：解压后进入项目根目录。推荐沿用原项目Windows、Python 3.8、RTX3050或支持BF16的CUDA GPU。
+本补充程序不下载数据；默认只加载本地模型，核心评测可离线运行。
+
+1. 无模型核验（只用Python标准库）
+python 张芮恺补充材料/zrk_eval.py dry-run
+python 张芮恺补充材料/zrk_eval.py audit-existing
+输出到 张芮恺补充材料/核验结果/。核验已有记录不属于个人复现。
+
+2. 安装运行依赖（独立环境）
+python -m pip install -r requirements-张芮恺补充.txt --extra-index-url https://download.pytorch.org/whl/cu118
+依赖清单是新补约束，当前机器未进行安装验证；不能称作历史环境锁文件。
+
+3. 显式获取固定模型（仅首次联网）
+python 张芮恺补充材料/zrk_eval.py download-model
+仓库Qwen/Qwen2.5-1.5B-Instruct，revision=989aa7980e4cf806f80c7fef2b1adb7bc71aa306。
+下载位置models/Qwen2.5-1.5B-Instruct。运行前自动核验原包列出的7个模型文件SHA256。
+
+4. 新正式对照（同一机器、同一模型、同一固定卷，完整200题）
+python 张芮恺补充材料/zrk_eval.py run --config baseline --operator 张芮恺
+python 张芮恺补充材料/zrk_eval.py run --config role --operator 张芮恺
+python 张芮恺补充材料/zrk_eval.py run --config strict --operator 张芮恺
+python 张芮恺补充材料/zrk_eval.py run --config sample1 --operator 张芮恺
+python 张芮恺补充材料/zrk_eval.py run --config vote2 --operator 张芮恺
+python 张芮恺补充材料/zrk_eval.py run --config vote5 --operator 张芮恺
+至少完成baseline+一项本人改进。所有配置的模型、精度、计时边界与评分器一致。采样1/2/5次为参数分析，temperature/top_p/top_k保持一致；不选择性重跑错题。
+原始输出包括实验参数.json、calls.csv、逐题结果.csv、各科成绩.csv、汇总.json、错误案例.csv。每次运行独立目录，不覆盖历史记录。
+中断/异常会保存失败状态并停止，不输出“完整实验”汇总；修复后按同一配置重跑全卷，保留失败目录。
+
+5. 独立重评分与比较
+python 张芮恺补充材料/zrk_eval.py rescore --run-dir "results/ZRK/实际运行目录"
+python 张芮恺补充材料/zrk_eval.py compare --baseline "results/ZRK/基线运行目录" --candidate "results/ZRK/改进运行目录"
+比较工具核验相同模型文件、数据、硬件/环境/线程及生成参数；只允许配置对应的研究因素发生变化。
+少样本/角色/严格提示对比baseline；投票配置对比sample1；投票对贪心的总体比较允许解码改变，但明确属于额外计算+采样的复合改变。
+重评分不会修改原始日志；不允许事后仅为某方案放宽解析器。
+
+6. 张芮恺本人交叉复现入口
+python 张芮恺补充材料/zrk_eval.py run --config reproduce_fewshot1 --operator 张芮恺
+使用原包一道同科例题内容，与原Qwen15B_3_1shot.ipynb同类提示。先核对原负责人林亦豪及设备/配置，再填写交叉复现登记表.csv。
+如条件不同，写“方法迁移验证”。工具不会自动把新运行确认为成员本人完成。
+
+Git：正式运行会记录完整HEAD、工作区状态、代码及配置SHA256。若不在Git仓库或工作区有未提交变更，会如实记录，不能当成完整版本追溯。请先纳入实际Git仓库并提交源码配置。
+
+2026-12-05 实际运行补充：
+本次实际Python为3.11.9。优先使用requirements-本次复跑.txt创建同版本独立环境；早先推荐3.8的说明是原包环境，不是本次环境。
+python -m pip install -r 张芮恺补充材料/requirements-本次复跑.txt
+模型可放在默认models目录，也可设置CEVAL_MODEL_DIR为已下载模型文件夹的绝对路径。核心运行默认local_files_only=True。
+共享采样池评估：
+python 张芮恺补充材料/zrk_eval.py derive-pool --run-dir "results/ZRK/实际vote5运行目录"
+已经生成的共享池目录不会被覆盖。共享池结果不是独立配置重跑，计时解释见报告。
+六题试跑：
+python 张芮恺补充材料/smoke_qwen.py
+也可设置CEVAL_PROJECT_DIR为项目绝对路径；默认脚本上一级目录为项目根目录。
+源码bundle核验：git bundle verify 张芮恺补充材料/运行源码.bundle
+可在新目录git clone该bundle，得到本次入口、配置和数据；原包Notebook和完整结果仍以本压缩包为准。
+
+2026-12-05 实际运行补充：
+本次实际Python为3.11.9。优先使用requirements-本次复跑.txt创建同版本独立环境；早先推荐3.8的说明是原包环境，不是本次环境。
+python -m pip install -r 张芮恺补充材料/requirements-本次复跑.txt
+模型可放在默认models目录，也可设置CEVAL_MODEL_DIR为已下载模型文件夹的绝对路径。核心运行默认local_files_only=True。
+共享采样池评估：
+python 张芮恺补充材料/zrk_eval.py derive-pool --run-dir "results/ZRK/实际vote5运行目录"
+已经生成的共享池目录不会被覆盖。共享池结果不是独立配置重跑，计时解释见报告。
+六题试跑：
+python 张芮恺补充材料/smoke_qwen.py
+也可设置CEVAL_PROJECT_DIR为项目绝对路径；默认脚本上一级目录为项目根目录。
+源码bundle核验：git bundle verify 张芮恺补充材料/运行源码.bundle
+可在新目录git clone该bundle，得到本次入口、配置和数据；原包Notebook和完整结果仍以本压缩包为准。

@@ -1,0 +1,12 @@
+{
+  "id": "reproduce_fewshot1",
+  "description": "复现林亦豪一道同科例题方法",
+  "status": "新补协议；实际完成状态以运行记录为准；不是历史CPU配置还原",
+  "prompt": "fewshot1",
+  "seed": 42,
+  "calls": 1,
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 48
+  }
+}

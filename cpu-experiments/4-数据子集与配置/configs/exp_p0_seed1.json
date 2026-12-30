@@ -1,0 +1,19 @@
+{
+  "n_shots": 0,
+  "save_prompt": true,
+  "prompt": "p0_baseline",
+  "subset": "data/subset/subset_v1_head60.jsonl",
+  "model_path": "models/Qwen2.5-1.5B-Instruct",
+  "mode": "single",
+  "gen": {
+    "device": "cpu",
+    "do_sample": false,
+    "dtype": "float32",
+    "batch_size": 8,
+    "seed": 1,
+    "max_new_tokens": 16
+  },
+  "change": "基线多 seed 波动实验（seed=1，子集前 60 题）",
+  "owner": "全员/波动实验",
+  "exp_id": "P0_seed1"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "sample1",
+  "description": "单次采样对照",
+  "status": "新补协议；实际完成状态以运行记录为准；不是历史CPU配置还原",
+  "prompt": "baseline",
+  "seed": 42,
+  "calls": 1,
+  "generation": {
+    "do_sample": true,
+    "max_new_tokens": 48,
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "top_k": 0
+  }
+}

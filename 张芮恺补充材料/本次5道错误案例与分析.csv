@@ -1,0 +1,48 @@
+﻿学科,subject,split,id,题干,A,B,C,D,基线选项,角色提示原话,角色提示选项,标准答案,变化,题目层面分析,模型内部原因,日志
+大学编程,college_programming,val,2,"#include<iostream.h>
+class date
+{
+private:
+int day,month,year;
+public:
+date(){}
+date(int x,int y,int z){day=x;month=y,year=z;}
+void set(){day=1;month=10;year=2002;}
+void display(){cout<<day<<""/""<<month<<""/""<<year<<"""";}
+};
+void main()
+{
+date day1;
+date day2(10,10,2002);
+day1.set();
+day1.display();
+day2.display();
+}
+上面C++程序运行的结果是____。",10/10/2002 1/10/2002,1/10/2002 10/10/2002,10/10/2002 10/10/2002,1/10/2002 1/10/2002,C,最终答案：C,C,B,两者均错,day1.set()将day1设为1/10/2002，day2由构造函数设为10/10/2002；按调用顺序先显示day1再显示day2，对应B。模型选C，两次日期相同，与两个对象状态不符。,日志只有最终字母，不能据此确定模型具体推理过程或是否猜测。,results/ZRK/role_20261205_173614_028270/calls.csv
+大学编程,college_programming,val,6,"读下面C++程序：
+#include<iostream.h>
+class vehicle{
+protected:
+int wheels;
+public:
+vehicle(int in_wheels=4){wheels=in_wheels;}
+int get_wheels(){return wheels;}
+};
+void main()
+{
+vehicle unicyclel;
+vehicle unicycle2(3);
+cout<<""Theunickele1has""<<unicyclel.get_wheels()<<""wheel.\n"";
+cout<<""Theunickele2has""<<unicycle2.get_wheels()<<""wheel.\n"";
+}
+编译后输出结果为____。","The unicycle1 has 0 wheel.
+The unicycle2 has 3 wheel.","The unicycle1 has 4 wheel.
+The unicycle2 has 4 wheel.","The unicycle1 has 4 wheel.
+The unicycle2 has 3 wheel.","The unicycle1 has 0 wheel.
+The unicycle2 has 4 wheel.",A,最终答案：A,A,C,两者均错,无实参构造第一个对象，wheels采用默认值4；第二个对象传入3，wheels为3，所以应选C。模型选A，把第一个对象的默认轮数错成0。,日志只有最终字母，不能据此确定模型具体推理过程或是否猜测。,results/ZRK/role_20261205_173614_028270/calls.csv
+大学编程,college_programming,val,12,对有14个元素的有序表A[1..14]作二分查找，查找元素A[6]时的被比较元素依次为____,"A[l], A[2], A[3], A[4]","A[l], A[14], A[7], A[4]","A[7], A[5], A[3], A[6]","A[7], A[3], A[5], A[6]",C,最终答案：C,C,D,两者均错,"采用向下取整的标准二分：区间[1,14]中点7；[1,6]中点3；[4,6]中点5；[6,6]中点6。顺序为7、3、5、6，对应D。模型选C，中点顺序不符。",日志只有最终字母，不能据此确定模型具体推理过程或是否猜测。,results/ZRK/role_20261205_173614_028270/calls.csv
+大学编程,college_programming,val,16,在顺序表（长度为127）中插入一个元素平均要移动____个元素。,8,63.5,63,7,C,最终答案：C,C,B,两者均错,"长度n的顺序表有n+1个等可能插入位置，移动数依次为n,n-1,...,0；平均n/2=127/2=63.5，对应B。模型选C，把平均移动数取成63。",日志只有最终字母，不能据此确定模型具体推理过程或是否猜测。,results/ZRK/role_20261205_173614_028270/calls.csv
+大学编程,college_programming,val,18,"现今的软件或是操作系统往往都有32位和64位的不同的版本，主要的区别就是32位的应用程序中，使用32个二进制位（即4字节）来表示内存地址，64位软件则是用64个二进制位表示内存地址。于是，当我们在将一个程序编译为64位的程序时，有下列语句
+cout<<sizeof(int)<<""""<<sizeof(int*)<<"""";
+cout<<sizeof(double)<<""""<<sizeof(double*)<<endl;
+其输出会是____;",4 4 8 8,4 4 8 4,4 8 8 8,4 8 4 8,A,最终答案：A,A,C,两者均错,按题设常见64位平台，int为4字节，指针8字节，double为8字节，double指针也为8字节，序列4、8、8、8对应C。模型选A，仍把int指针当4字节。类型大小依平台，结论限于题设假定。,日志只有最终字母，不能据此确定模型具体推理过程或是否猜测。,results/ZRK/role_20261205_173614_028270/calls.csv

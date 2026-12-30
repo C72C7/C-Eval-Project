@@ -1,0 +1,39 @@
+{
+  "名称": "C-Eval 备用卷",
+  "来源": "https://huggingface.co/datasets/ceval/ceval-exam",
+  "版本": "617524a00b307ff6f9933702f724131fe12ca7ce",
+  "划分": "val",
+  "总题数": 200,
+  "每科题数": 20,
+  "选科理由": "选取正式卷以外的10个学科，每科20题。",
+  "种子": 20261202,
+  "规则": "每科按 SHA-256(种子|subject|id) 的摘要升序排除正式卷、试跑和已选题中的重复题干后取前20题，再按原始 id 排序。排序仅使用标识。",
+  "学科": {
+    "computer_architecture": "计算机组成",
+    "electrical_engineer": "注册电气工程师",
+    "clinical_medicine": "临床医学",
+    "plant_protection": "植物保护",
+    "modern_chinese_history": "近代史纲要",
+    "art_studies": "艺术学",
+    "business_administration": "工商管理",
+    "teacher_qualification": "教师资格",
+    "legal_professional": "法律职业资格",
+    "tax_accountant": "税务师"
+  },
+  "各科原始题数": {
+    "computer_architecture": 21,
+    "electrical_engineer": 37,
+    "clinical_medicine": 22,
+    "plant_protection": 22,
+    "modern_chinese_history": 23,
+    "art_studies": 33,
+    "business_administration": 33,
+    "teacher_qualification": 44,
+    "legal_professional": 23,
+    "tax_accountant": 49
+  },
+  "SHA256": {
+    "备用考卷.csv": "dfac4cd3805533fbd8125f6a9848cf02288f60a701c2225b52e1c934544be6e7",
+    "标准答案.csv": "e2196291418c5709dc94125310d4eee483c85a5cff1d6c04e4a4d91c46bc1978"
+  }
+}

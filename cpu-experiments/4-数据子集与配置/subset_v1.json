@@ -1,0 +1,21 @@
+{
+  "version": "v1",
+  "seed": 20250601,
+  "split": "val",
+  "per_subject": 25,
+  "subjects": {
+    "high_school_mathematics": "STEM",
+    "college_physics": "STEM",
+    "computer_network": "STEM",
+    "high_school_chemistry": "STEM",
+    "high_school_geography": "Social Science",
+    "college_economics": "Social Science",
+    "high_school_history": "Humanities",
+    "chinese_language_and_literature": "Humanities"
+  },
+  "subset_sha256": "410565c715f0de7b5d73c3240ff36b0b5f16df842eba0504893140de39df387c",
+  "n_items": 200,
+  "source": "C-Eval (ceval/ceval-exam) parquet, split=val",
+  "selection": "per-subject random.sample with seed=seed*1000+subject_index; no filtering by model output",
+  "demo_policy": "少样本示例取自 data/raw/ceval/<subject>/dev-*.parquet 的前 k 条，可复现；示例不来自题目池筛选结果的同一批次"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "role",
+  "description": "学科专家角色",
+  "status": "新补协议；实际完成状态以运行记录为准；不是历史CPU配置还原",
+  "prompt": "role",
+  "seed": 42,
+  "calls": 1,
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 48
+  }
+}

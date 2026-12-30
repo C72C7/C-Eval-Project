@@ -1,0 +1,80 @@
+[
+  {
+    "id": 0,
+    "question": "据美国钢铁业统计，1870年，美国有钢铁企业808个，工人7.8万人，钢产量320万吨，投资额1210万美元；到1900年，美国有钢铁企业669个，工人27.2万人，钢产量2950万吨，投资额5.9亿美元。这一数据反映的19世纪后期美国钢铁业发展变化的主要特征是____",
+    "A": "行业竞争激烈",
+    "B": "生产和资本走向集中",
+    "C": "企业规模保持稳定",
+    "D": "劳动生产率快速提高",
+    "answer": "B",
+    "explanation": "",
+    "subject": "high_school_history",
+    "学科": "高中历史",
+    "来源": "https://datasets-server.huggingface.co/rows?dataset=ceval%2Fceval-exam&config=high_school_history&split=val&offset=0&length=3"
+  },
+  {
+    "id": 1,
+    "question": "昭示着中华人民共和国的最高权力属于人民的标志是：____",
+    "A": "人民代表大会制度的确立",
+    "B": "新中国的成立",
+    "C": "社会主义制度的初步确立",
+    "D": "政治协商制度的形成",
+    "answer": "A",
+    "explanation": "",
+    "subject": "high_school_history",
+    "学科": "高中历史",
+    "来源": "https://datasets-server.huggingface.co/rows?dataset=ceval%2Fceval-exam&config=high_school_history&split=val&offset=0&length=3"
+  },
+  {
+    "id": 2,
+    "question": "隋唐时期，陆路与海上“丝绸之路”基本畅通，唐朝设市舶司主管对外港口贸易，宋代对招商有成效的官吏实行提高级别待遇的政策，泉州、广州接此执行。可见，唐宋时期海外贸易的活跃是____",
+    "A": "政府政策推动的结果",
+    "B": "造船业发达的产物",
+    "C": "重农政策松动的表现",
+    "D": "丝织业兴盛的体现",
+    "answer": "A",
+    "explanation": "",
+    "subject": "high_school_history",
+    "学科": "高中历史",
+    "来源": "https://datasets-server.huggingface.co/rows?dataset=ceval%2Fceval-exam&config=high_school_history&split=val&offset=0&length=3"
+  },
+  {
+    "id": 0,
+    "question": "中国实行可持续发展的核心是：____",
+    "A": "发展是关键",
+    "B": "经济增长为主",
+    "C": "人民生活水平提高",
+    "D": "自然资源合理利用B.季节性特点",
+    "answer": "A",
+    "explanation": "",
+    "subject": "high_school_geography",
+    "学科": "高中地理",
+    "来源": "https://datasets-server.huggingface.co/rows?dataset=ceval%2Fceval-exam&config=high_school_geography&split=val&offset=0&length=3"
+  },
+  {
+    "id": 1,
+    "question": "采用下玻璃温室生产蔬菜、花卉，属于农业分类中的：____",
+    "A": "粗放农业",
+    "B": "自给农业",
+    "C": "种植园农业",
+    "D": "密集农业",
+    "answer": "D",
+    "explanation": "",
+    "subject": "high_school_geography",
+    "学科": "高中地理",
+    "来源": "https://datasets-server.huggingface.co/rows?dataset=ceval%2Fceval-exam&config=high_school_geography&split=val&offset=0&length=3"
+  },
+  {
+    "id": 2,
+    "question": "下列有关昼夜长短状况的叙述正确的是：____",
+    "A": "9月23日赤道昼大于夜",
+    "B": "12月22日南半球昼小于夜",
+    "C": "6月22日北半球昼大于夜",
+    "D": "3月21日有北极圈上出现极昼现象",
+    "answer": "C",
+    "explanation": "",
+    "subject": "high_school_geography",
+    "学科": "高中地理",
+    "来源": "https://datasets-server.huggingface.co/rows?dataset=ceval%2Fceval-exam&config=high_school_geography&split=val&offset=0&length=3"
+  }
+]

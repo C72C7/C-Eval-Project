@@ -1,0 +1,19 @@
+{
+    "n_shots":  0,
+    "save_prompt":  true,
+    "prompt":  "p0_baseline",
+    "subset":  "data/subset/subset_v1.jsonl",
+    "model_path":  "models/Qwen2.5-1.5B-Instruct",
+    "mode":  "single",
+    "gen":  {
+                "device":  "cpu",
+                "do_sample":  false,
+                "dtype":  "float32",
+                "batch_size":  8,
+                "seed":  0,
+                "max_new_tokens":  16
+            },
+    "change":  "官方 zero-shot answer-only 模板，greedy 解码（16 新 token）",
+    "owner":  "全员",
+    "exp_id":  "P0_baseline"
+}

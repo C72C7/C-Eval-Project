@@ -1,0 +1,19 @@
+{
+  "n_shots": 0,
+  "save_prompt": true,
+  "prompt": "pA1_strict_format",
+  "subset": "data/subset/subset_v1.jsonl",
+  "model_path": "models/Qwen2.5-1.5B-Instruct",
+  "mode": "single",
+  "gen": {
+    "device": "cpu",
+    "do_sample": false,
+    "dtype": "float32",
+    "batch_size": 8,
+    "seed": 0,
+    "max_new_tokens": 16
+  },
+  "change": "在提示词中强约束输出格式为 '答案：X'（其余同 P0）",
+  "owner": "组员A(提示词)",
+  "exp_id": "P_A1_strict_format"
+}
